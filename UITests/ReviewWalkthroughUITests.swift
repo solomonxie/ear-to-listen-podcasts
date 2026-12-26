@@ -8,6 +8,9 @@ final class ReviewWalkthroughUITests: XCTestCase {
         app.launch()
         pause(2)
 
+        app.buttons["Got it"].firstMatch.tapWhenReady()
+        pause(1)
+
         app.buttons["Try the sample library"].firstMatch.tapWhenReady()
         pause(3)
 

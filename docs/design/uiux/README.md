@@ -11,7 +11,7 @@ primary · `[ x ]` secondary · `( x )` text button · `›` pushes · `⟳` wor
 ## Screen map
 
 ```
- launch
+ launch ──▶ [PrivacyNote]  (first launch only)
    │
    ▼
  HomeView ── one scrolling page, no tab bar ─────────────────────┐

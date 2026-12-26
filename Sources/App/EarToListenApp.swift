@@ -28,6 +28,7 @@ struct EarToListenApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .privacyNoteOnFirstLaunch()
                 // A reinstall gets its data back before anything is shown, without being
                 // asked — on a first launch there's no context for that question.
                 .task { await FirstRunRestore.runIfNeeded() }

@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// Settings, the overview: what's used often is a row here, and everything with more than
-/// a switch to it is one tap further in.
+/// a switch to it is one tap further in. ABOUT also holds Privacy and Source code.
 ///
 /// ```
 ///  LIBRARY            BACKUP              AI           GENERAL          ABOUT
@@ -14,6 +14,7 @@ struct SettingsSectionView: View {
     @ObservedObject private var autoBackup = AutoBackup.shared
     @EnvironmentObject private var language: AppLanguageStore
     @State private var openPicker: String?
+    @State private var showingPrivacy = false
     @State private var isDemo = AppMode.isDemo
     @AppStorage(ScreenAwake.key) private var keepsScreenOn = false
 
@@ -94,7 +95,21 @@ struct SettingsSectionView: View {
                 NavigationLink { AboutSettingsView(viewModel: viewModel) } label: {
                     SettingsRow(icon: "info.circle.fill", tint: .gray, title: "About Ear to Listen", value: appVersion)
                 }
+                SettingsDivider()
+                Button { showingPrivacy = true } label: {
+                    SettingsRow(icon: "lock.fill", tint: .green, title: "Privacy")
+                }
+                SettingsDivider()
+                Link(destination: PrivacyNote.sourceURL) {
+                    SettingsRow(icon: "chevron.left.forwardslash.chevron.right", tint: .indigo, title: "Source code")
+                }
             }
+            .sheet(isPresented: $showingPrivacy) { PrivacyNote() }
+
+            Text("Ear to Listen is open source.")
+                .sectionHint()
+                .padding(.horizontal, 20)
+                .padding(.top, -14)
         }
         .sectionRow()
         // The docked mini player sits over the end of the page, and Settings is the end

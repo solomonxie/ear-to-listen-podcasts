@@ -5203,6 +5203,146 @@
           }
         }
       }
+    },
+    "Your library\nstays yours": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的媒体库\n始终属于你"
+          }
+        }
+      }
+    },
+    "No account, no ads, no tracking.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无需账号，没有广告，不做追踪。"
+          }
+        }
+      }
+    },
+    "Kept on your device": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存在你的设备上"
+          }
+        }
+      }
+    },
+    "Your library, playlists and transcripts are stored here. Keys stay in the Keychain. There are no Ear to Listen servers.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "媒体库、播放列表和文字稿都保存在这里。密钥存放在钥匙串中。Ear to Listen 没有任何服务器。"
+          }
+        }
+      }
+    },
+    "Your own storage": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你自己的存储"
+          }
+        }
+      }
+    },
+    "iCloud Drive backup starts off. Restoring from it after a reinstall turns it on, and Remove All App Data saves a last copy there either way. A bucket you connect also gets backups, artwork you pick and a list of your YouTube videos.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 云盘备份默认关闭。重新安装后如果从中恢复，它会自动开启；「Remove All App Data」时，无论开关状态都会在那里存一份最后的副本。你连接的存储桶还会收到备份、你挑选的封面图片和你的 YouTube 视频清单。"
+          }
+        }
+      }
+    },
+    "Online only for what you use": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只为你用到的功能联网"
+          }
+        }
+      }
+    },
+    "Audio streams from your storage. YouTube videos come from YouTube, whose player may show ads and track you. With your AI key, audio or text goes to that provider, including file names and tags during sync. Image search sends names to Google in your browser.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "音频从你的存储流式播放。YouTube 视频来自 YouTube，其播放器可能展示广告并追踪你。添加 AI 密钥后，音频或文字会发送给对应的服务商，同步时也包括文件名和标签。图片搜索会在浏览器中把名称发送给 Google。"
+          }
+        }
+      }
+    },
+    "Open source": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "开源"
+          }
+        }
+      }
+    },
+    "Anyone can read the code and check these promises.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任何人都可以查看代码，核实这些承诺。"
+          }
+        }
+      }
+    },
+    "Got it": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "知道了"
+          }
+        }
+      }
+    },
+    "Privacy": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隐私"
+          }
+        }
+      }
+    },
+    "Source code": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "源代码"
+          }
+        }
+      }
+    },
+    "Ear to Listen is open source.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ear to Listen 是开源软件。"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

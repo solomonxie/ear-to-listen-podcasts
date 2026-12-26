@@ -41,6 +41,20 @@ Settings holds only what has nowhere better to live:
  per-episode transcribing → the episode's own page      (transcript.md)
 ```
 
+## About group, privacy note
+
+```
+ ABOUT
+ ⓘ About Ear to Listen                     1.0 (1) ›
+ 🔒 Privacy                                        ›   ← reopens the sheet
+ </> Source code                                   ›   ← GitHub, in the browser
+ Ear to Listen is open source.
+```
+
+The sheet (`App/PrivacyNote.swift`, mock `../privacy-welcome.html`) also opens
+once on first launch, over Home; `Got it` or swipe-down marks it seen. Never in
+demo mode or screenshot builds.
+
 ## Restoring — asked at the point of action
 
 The picker comes first; the question comes after, with the file already chosen,
