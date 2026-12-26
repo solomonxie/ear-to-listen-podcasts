@@ -60,7 +60,7 @@ enum CloudDrive {
 
     /// How many days back this destination keeps. The bucket is where "what did this look
     /// like in March" lives; here, ten is what a phone's worth of mistakes needs.
-    static let keptArchives = 10
+    static let keptArchives = 3
 
     static func write(_ archive: Data) async throws {
         try await write(archive, named: BackupArchiveName.current())
